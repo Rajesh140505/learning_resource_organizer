@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Learning-Resource-Organizer/',
+  base: '/learning_resource_organizer/',
 });
